@@ -13,7 +13,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
 # Pixabay API Key 설정 (본인의 키 입력)
 PIXABAY_API_KEY = "58000181-56d7c060e1abab72e931c6837"
-
+BASE_DIR = r"F:\Project\AI-course\n8n"
 
 def create_shorts_from_scenes(
     assets_dir="output/assets", output_path="final_shorts.mp4"
@@ -88,7 +88,7 @@ def download_comfy_image(query, output_path):
 
     # ComfyUI 로컬 서버 주소
     COMFY_URL = "http://127.0.0.1:8188"
-    workflow_api_json_path = r"E:\Project\AI-course\n8n\workflow_api.json"
+    workflow_api_json_path = os.path.join(BASE_DIR, "workflow_api.json")
     # 1. 사전에 저장해둔 API 형식의 워크플로우 JSON 불러오기
     try:
         with open(workflow_api_json_path, "r", encoding="utf-8") as f:
@@ -218,7 +218,7 @@ def download_pixabay_image(query, output_path):
 
 def main():
     # 입력 파일 경로 설정
-    input_json_path = r"E:\Project\AI-course\n8n\output\input_data.json"
+    input_json_path = os.path.join(BASE_DIR, "output", "input_data.json")
 
     if not os.path.exists(input_json_path):
         print(f"에러: 입력 JSON 파일을 찾을 수 없습니다: {input_json_path}")
@@ -238,7 +238,7 @@ def main():
     print(f"제목: {title}")
     print(f"총 씬 수: {len(scenes)}개\n")
 
-    output_dir = r"E:\Project\AI-course\n8n\output\assets"
+    output_dir = os.path.join(BASE_DIR, "output", "assets")
     os.makedirs(output_dir, exist_ok=True)
 
     for i, scene in enumerate(scenes):
@@ -262,14 +262,14 @@ def main():
         print("-" * 30)
 
     # 최종 합성용 데이터 경로 저장
-    current_shorts_path = r"E:\Project\AI-course\n8n\output\current_shorts.json"
+    current_shorts_path = os.path.join(
+        BASE_DIR, "output", "current_shorts.json"
+    )
     with open(current_shorts_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
     print("\n성공: 모든 에셋 준비 및 JSON 저장이 완료되었습니다.")
-    create_shorts_from_scenes(
-        r"E:\Project\AI-course\n8n\output\assets", "final_shorts.mp4"
-    )
+    create_shorts_from_scenes(output_dir, "final_shorts.mp4")
 
 
 if __name__ == "__main__":

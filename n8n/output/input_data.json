@@ -1,30 +1,30 @@
 {
   "quote_info": {
     "author": "세네카",
-    "quote_kr": "우리가 삶이 짧다고 불평하면서도, 마치 삶이 끝없이 이어진 것처럼 행동한다.",
+    "quote_kr": "우리가 삶이 짧다고 불평하면서도, 마치 삶이 끝나지 않을 것처럼 행동한다.",
     "quote_en": "It is not that we have a short time to live, but that we waste a lot of it."
   },
-  "title": "당신이 오늘 허투루 흘려보낸 시간에 대하여",
+  "title": "당신이 매일 허비하는 시간의 진짜 의미 ⏳",
   "scenes": [
     {
       "scene_number": 1,
-      "narration": "혹시 오늘 하루도 아무것도 이룬 게 없다고 자책하고 계신가요? 어쩌면 우리는, 가장 소중한 자원을 가장 낭비하고 있을지도 모릅니다.",
-      "image_prompt": "lonely clock"
+      "narration": "우리는 늘 시간이 없다고 말합니다. 하지만 정말 시간이 부족한 걸까요?",
+      "image_prompt": "Cinematic vertical 9:16 shot of an hourglass with sand rapidly falling, dark moody background, dramatic lighting, 8k resolution"
     },
     {
       "scene_number": 2,
-      "narration": "고대 로마의 철학자 세네카는 이렇게 말했습니다. 우리는 삶이 짧다고 불평하면서도, 마치 삶이 끝없이 이어진 것처럼 행동한다고 말이죠.",
-      "image_prompt": "ancient philosopher"
+      "narration": "로마의 철학자 세네카는 이렇게 말했습니다. '우리가 삶이 짧다고 불평하면서도, 마치 삶이 끝나지 않을 것처럼 행동한다.'",
+      "image_prompt": "A thoughtful ancient Roman philosopher silhouette standing against a sunset, vertical 9:16 ratio, moody aesthetic"
     },
     {
       "scene_number": 3,
-      "narration": "시간은 눈앞에서 모래처럼 빠져나갑니다. 내일이 당연하게 주어질 거라는 착각 속에서, 진정으로 사랑해야 할 순간들을 미루고 있지는 않나요?",
-      "image_prompt": "falling sand"
+      "narration": "내일이 영원히 올 것처럼 미루고 있지는 않나요? 가장 소중한 시간은 바로 지금 이 순간입니다.",
+      "image_prompt": "Inspiring landscape with golden hour sunlight breaking through dark clouds, vertical 9:16 aspect ratio, dramatic view"
     },
     {
       "scene_number": 4,
-      "narration": "오늘이라는 시간은 다시 오지 않습니다. 지금 이 순간을 가장 뜨겁게 살아보세요. 당신의 내일을 응원합니다.",
-      "image_prompt": "sunset horizon"
+      "narration": "오늘 당신의 시간을 어떻게 쓰시겠습니까? 깊은 여운이 남았다면 구독을 눌러주세요.",
+      "image_prompt": "Minimalist calm starry night sky, vertical 9:16, peaceful and emotional vibe, cinematic lighting"
     }
   ]
 }
