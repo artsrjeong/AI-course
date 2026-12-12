@@ -8,6 +8,7 @@ import pytz
 
 from langchain_community.tools import DuckDuckGoSearchResults
 from langchain_community.utilities import DuckDuckGoSearchAPIWrapper
+from ddgs.exceptions import DDGSException
 
 # 모델 초기화
 llm = ChatOllama(model="gemma4:e2b", base_url="http://127.0.0.1:11434")
@@ -50,8 +51,12 @@ def get_web_search(query: str, search_period: str) -> str:	#①
         results_separator=';\n'
     )
 
-    docs = search.invoke(query)
-    return docs
+    try:
+        return search.invoke(query)
+    except DDGSException:
+        message = "웹 검색 결과가 없거나 검색 서비스에 일시적인 문제가 있습니다. 검색어를 바꾸거나 잠시 후 다시 시도해 주세요."
+        st.warning(message)
+        return message
 
 
 # 도구 바인딩

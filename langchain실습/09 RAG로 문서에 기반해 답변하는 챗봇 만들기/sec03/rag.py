@@ -15,6 +15,8 @@ def get_ai_response(messages, docs):
     for chunk in response:
         yield chunk
 
+
+
 # Streamlit 앱
 st.title("💬 GPT-4o Langchain Chat")
 

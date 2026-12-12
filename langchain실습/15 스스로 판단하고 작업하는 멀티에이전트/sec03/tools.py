@@ -1,4 +1,5 @@
 from ddgs import DDGS
+from ddgs.exceptions import DDGSException
 from tavily import TavilyClient
 from langchain_core.tools import tool
 from langchain_community.document_loaders import WebBaseLoader
@@ -41,7 +42,14 @@ def web_search(query: str):
     Returns:
         dict: 검색 결과
     """
-    search_results = DDGS().text(query, max_results=5)
+    try:
+        search_results = list(DDGS().text(query, max_results=5))
+    except DDGSException as e:
+        if "No results found" not in str(e):
+            raise
+        print(f"웹 검색 결과가 없습니다: {query}")
+        search_results = []
+
     results = [
         {
             "title": result.get("title", ""),

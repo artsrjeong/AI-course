@@ -117,9 +117,9 @@
     {
       "epoch": 1.0,
       "eval_loss": 0.2168637067079544,
-      "eval_runtime": 4.9693,
-      "eval_samples_per_second": 590.621,
-      "eval_steps_per_second": 18.514,
+      "eval_runtime": 5.0493,
+      "eval_samples_per_second": 581.271,
+      "eval_steps_per_second": 18.22,
       "eval_token_accuracy": 0.9272634885439763,
       "step": 1577
     },
@@ -238,9 +238,9 @@
     {
       "epoch": 2.0,
       "eval_loss": 0.2025449424982071,
-      "eval_runtime": 4.8997,
-      "eval_samples_per_second": 599.013,
-      "eval_steps_per_second": 18.777,
+      "eval_runtime": 5.2216,
+      "eval_samples_per_second": 562.086,
+      "eval_steps_per_second": 17.619,
       "eval_token_accuracy": 0.9316888396156688,
       "step": 3154
     }
